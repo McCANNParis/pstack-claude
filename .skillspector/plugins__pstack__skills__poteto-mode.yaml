@@ -1,0 +1,118 @@
+# SkillSpector baseline — findings listed here are suppressed on future scans.
+# Edit 'reason' fields and add glob 'rules' as needed. See docs/SUPPRESSION.md.
+version: 2
+scanner_version: 2.13.8
+rules: []
+fingerprints:
+- hash: sha256:1f6fec210e79d238a9a8ffb6e4ab778930e5cceb12febb0fab1b66c5a8f4399c
+  rule_id: LP3
+  file: SKILL.md
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:8a5fcbb14a98c96d27604ced8cc9a621f37f2dd030f5d9d962e17ba6e00abdaa
+  rule_id: AS1
+  file: references/agy-tools.md
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:0a8ab235191e3c98c86f9ce2dd1b44c2e45c5852529394f7bf76569071364921
+  rule_id: AS1
+  file: references/agy-tools.md
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:4fc6dfafdc2bf7464ec69c2f36c9b0a6ac6c2c87c62b43b85cbe342ae696a55b
+  rule_id: AS1
+  file: references/agy-tools.md
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:0c1ed5ce2fd4d99431544e59f3754faf7e50f19613c59487be97a6508a2e3636
+  rule_id: AS1
+  file: references/agy-tools.md
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:20d9f0b01e6126e6a103e1cfe59259449a6aea4de1f0dd3e26ae86e0a3b87355
+  rule_id: AS2
+  file: references/agy-tools.md
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:77c96179ce0805f96587e5fa5a78fd44901b9c0db8affa8143b91e5176e49889
+  rule_id: AS1
+  file: references/codex-tools.md
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:a129eab1f251d6ffcae3a79ea6f8e23932d87d21dbcdfc1d1e693e8db389a0c8
+  rule_id: AS2
+  file: references/codex-tools.md
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:9d6ecfc2adb4f561db00cb718b0e650f75a5e79f845463a8ae7b3c241429a3b6
+  rule_id: AS2
+  file: references/grok.md
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:f383d826e889623e9d7c4d9d8dc6b0d6c169b40275095d66d0f3fa4e041c4f21
+  rule_id: AS2
+  file: references/minimax-tools.md
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:7f880d3f8d844edf075b4bf96e7a46f496ebef9a6adc51854359fbec3db415a5
+  rule_id: AS2
+  file: references/muse-tools.md
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:2a36b1fa4ae84eae9e25b2a30364514adcc26d360eab92e3b1a0d52aafe81f0b
+  rule_id: AS2
+  file: references/pi-tools.md
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:e68a1195e986e9ea92d5d31fa1beb406e61db23a0f1cf3877e464662c0251044
+  rule_id: E1
+  file: scripts/watch-pr/transport.test.ts
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:c4824371e995c64fde98b9fcfe46050a0b1333ff59a956df696a627f1bc88d86
+  rule_id: E1
+  file: scripts/watch-pr/transport.test.ts
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:0d82968fc94b13f7697f9efe7f36bc8a63789a83b71f6cf9cba125f8a8a481fb
+  rule_id: EA2
+  file: SKILL.md
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:44fcb038d7ae994bccf990d5c6bfa48bbb10675d5ed1eb7078280f8b5ca1beca
+  rule_id: EA2
+  file: playbooks/worktree-cleanup.md
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:b2e2b20cd327a68ed7d71f03fdb8b5b546480910030fb22d229a90a74e01b8a6
+  rule_id: EA2
+  file: scripts/watch-pr/policy.port.test.ts
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:00010dfc6b2bce361a126dfc52e5022b21122431c275ceba554e86aa84333c34
+  rule_id: EA4
+  file: scripts/watch-pr/policy.port.test.ts
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:53092ef4e3769efcf550624f4c2d9af42e77582f6333c974316cdf146bd3616c
+  rule_id: EA2
+  file: scripts/worktree-audit.mjs
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:83988962c9b2d40760cc416de495783be036c464d10193ccf9ffe4da742ef538
+  rule_id: OH3
+  file: scripts/watch-pr/github.ts
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:ba0e88e1755d79960677f1eabce67835810f5bf9c88fe507cc5f0d4f1a665501
+  rule_id: RA2
+  file: playbooks/autopilot-full.md
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:e1e761b33287e8cd9af43b5af7a0fc84085266509e3a0c55c6bd1321915919ee
+  rule_id: RA2
+  file: references/agy-tools.md
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:36aab21f730abae2ee7a3d92d5db08c0bc1f8443bbbeda18e0687c3649f0ed6b
+  rule_id: RA2
+  file: references/pi-tools.md
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:708408de5213978caaa757ad039fb96cb03931eef3830742ae6cb2c95b9ad17b
+  rule_id: SC1
+  file: scripts/package.json
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:7772fd8899c053b234ffd92226c342bff7cb3d093fddda005b9fedf7b47a2d91
+  rule_id: SC1
+  file: scripts/package.json
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:87f40dacd16352b1a9ea4cbda817dff2bc2fca398c143fc5384f4a6b8caedf26
+  rule_id: SC4
+  file: scripts/package.json
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:f769f79e915325a60f243081885d70ad87214280b4c6be16a44f4605cb6a5d25
+  rule_id: TM1
+  file: playbooks/autopilot-full.md
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:8b89bfa8e3f87183ccee92d9cb56882e5be8e2266df9e9eac99da48c4e9f1059
+  rule_id: TM1
+  file: references/merge-safety.md
+  reason: Reviewed when the SkillSpector check was added
