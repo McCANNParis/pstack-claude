@@ -1,0 +1,50 @@
+# SkillSpector baseline — findings listed here are suppressed on future scans.
+# Edit 'reason' fields and add glob 'rules' as needed. See docs/SUPPRESSION.md.
+version: 2
+scanner_version: 2.13.8
+rules: []
+fingerprints:
+- hash: sha256:7d5905446199a2e1f8a7f00031e5ae1b5eddf11b116a81254e1b7f74fb81d82f
+  rule_id: LP3
+  file: SKILL.md
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:3bf801c45d45e50cd08b7e5b335f11ddbd1178db6e1097c5a86ed99ac6476bed
+  rule_id: SC4
+  file: scripts/package.json
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:fc1ae59a61946e9a6d272c118d040e8a792adf301dbb68b6ede86a5177af9c65
+  rule_id: P6
+  file: scripts/ir.ts
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:fa66e670e0f56f66243c20b7346c3d7e38c38373f1e4553d4e8c1f82cba004c2
+  rule_id: P6
+  file: scripts/run.ts
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:90d07c2736189f3434cd6bccde23863437d396bb95d720798cb0ce7467a3e765
+  rule_id: P6
+  file: scripts/run.ts
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:972f9ff0630c4f4bb28469c687029748fc47a11314d0c2bbb55fc8b0ba82dec5
+  rule_id: P6
+  file: scripts/test/differential.test.ts
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:3b83c538493c62ae6762aa977362765b687f02c917a226a926883dd3cdf4da8f
+  rule_id: TM1
+  file: scripts/test/corpus/TwoPhase/TwoPhase.tla
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:57e9c6b3c9c8edd5b1bb489272c661e695c3cd9c036ba703fe95dfafc794caa8
+  rule_id: TM1
+  file: scripts/test/corpus/TwoPhaseFixed/TwoPhaseFixed.tla
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:1009e20b85c32df6dcf7b0aa24cd634d4bde61fd5a7f65880e15ef5d6deedcbd
+  rule_id: TM1
+  file: scripts/test/corpus/TwoPhaseFixed/TwoPhaseFixed.tla
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:cf830809b458f32c3aed641d05c2b2dbcbf0092eb727ce70e87fdbfc42930648
+  rule_id: YR4
+  file: scripts/test/labels.ts
+  reason: Reviewed when the SkillSpector check was added
+- hash: sha256:c16438f1b0c8fe616790391fbacf147b2386f9b2b5d6a3664d6dd92bfa37f768
+  rule_id: AE1
+  file: SKILL.md
+  reason: Reviewed when the SkillSpector check was added
